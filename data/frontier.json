@@ -1,0 +1,1291 @@
+{
+  "as_of_date": "2027-01-02",
+  "updated_at": "2027-01-02T03:26:53.875836+00:00",
+  "model_version": "ABT-v1.3",
+  "sources_status": [
+    {
+      "id": "hf_daily_papers",
+      "name": "Hugging Face Daily Papers",
+      "category": "papers",
+      "ok": true,
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 82.1,
+      "item_count": 25,
+      "used_cache": false,
+      "latest_date": "2026-12-30",
+      "error": null
+    },
+    {
+      "id": "epoch_notable_models_csv",
+      "name": "Epoch AI Notable Models",
+      "category": "training_cost",
+      "ok": true,
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 224.3,
+      "item_count": 15,
+      "used_cache": false,
+      "latest_date": "2026-12-31",
+      "error": null
+    },
+    {
+      "id": "epoch_data_centers_csv",
+      "name": "Epoch AI Data Centers",
+      "category": "datacenter_infra",
+      "ok": true,
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 79.5,
+      "item_count": 95,
+      "used_cache": false,
+      "latest_date": "2027-01-02",
+      "error": null
+    },
+    {
+      "id": "openrouter_models",
+      "name": "OpenRouter Model Pricing",
+      "category": "inference_pricing",
+      "ok": true,
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 99.5,
+      "item_count": 314,
+      "used_cache": false,
+      "latest_date": "2027-01-02",
+      "error": null
+    },
+    {
+      "id": "litellm_pricing_json",
+      "name": "LiteLLM Model Pricing",
+      "category": "inference_pricing",
+      "ok": true,
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 32.8,
+      "item_count": 3192,
+      "used_cache": false,
+      "latest_date": "2027-01-02",
+      "error": null
+    }
+  ],
+  "daily_papers": [
+    {
+      "id": "2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 87,
+      "authors": [
+        "Yuhan Guo",
+        "Pengfei Wang",
+        "Qiankun Shi",
+        "Feng Ji",
+        "Wang Qi",
+        "Yidong He",
+        "Sicong Xie",
+        "Guannan Zhang"
+      ],
+      "organization": "Accio",
+      "tags": [
+        "reasoning",
+        "multimodal"
+      ],
+      "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass…"
+    },
+    {
+      "id": "2612.39189",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "published_at": "2026-12-22T19:00:00Z",
+      "upvotes": 42,
+      "authors": [
+        "Zihao Li",
+        "Sirui Chen",
+        "Xuying Ning",
+        "Tianxin Wei",
+        "Xiyuan Yang",
+        "Jingrui He"
+      ],
+      "organization": "University of Illinois at Urbana-Champaign",
+      "tags": [
+        "agents"
+      ],
+      "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct…"
+    },
+    {
+      "id": "2612.51192",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "published_at": "2026-12-30T19:00:00Z",
+      "upvotes": 36,
+      "authors": [
+        "Junyu Zhang",
+        "Mingtong Zhang",
+        "Runpei Dong",
+        "Xialin He",
+        "Edison Zhu",
+        "Yuchen Zhou",
+        "Saurabh Gupta",
+        "C. Karen Liu"
+      ],
+      "organization": "Amazon Frontier AI & Robotics",
+      "tags": [
+        "world-action models",
+        "WAMs",
+        "video generation",
+        "video understanding",
+        "language grounding",
+        "multimodal understanding"
+      ],
+      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined…"
+    },
+    {
+      "id": "2612.48479",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 27,
+      "authors": [
+        "Hojung Jung",
+        "Youngrok Park",
+        "Sihyun Yu",
+        "Jaehyeong Jo",
+        "Sangwon Jang",
+        "Juhyeong Kim",
+        "Sangmin Bae",
+        "Se-Young Yun"
+      ],
+      "organization": "KAIST AI",
+      "tags": [
+        "diffusion models",
+        "denoiser",
+        "sampling depth",
+        "Recursive Diffusion Transformer",
+        "R-DiT",
+        "recursion depth"
+      ],
+      "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints. We introduce Recursive Diffusion Transformer (R-DiT), which introduces recursion depth…"
+    },
+    {
+      "id": "2612.51119",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "published_at": "2026-12-30T19:00:00Z",
+      "upvotes": 22,
+      "authors": [
+        "Zengyi Wo",
+        "Yukang Cao",
+        "Shiyu Zhang",
+        "Zeyu Lou",
+        "Chengjing Yuan",
+        "Wende Tan",
+        "ZY Cui",
+        "Jingkang Yang"
+      ],
+      "organization": null,
+      "tags": [
+        "vision-language-action (VLA) policy",
+        "post-training",
+        "proactive takeover",
+        "reactive takeover",
+        "frozen policy",
+        "action masking"
+      ],
+      "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the…"
+    },
+    {
+      "id": "2612.47935",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 13,
+      "authors": [
+        "Weifeng Lin",
+        "Xuecheng Wu",
+        "Ruiqi Yan",
+        "Chaojun Ni",
+        "Haotian Hou",
+        "Ganlong Zhao",
+        "Yuning Zhang",
+        "Yufei Liu"
+      ],
+      "organization": null,
+      "tags": [
+        "agents",
+        "multimodal"
+      ],
+      "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM…"
+    },
+    {
+      "id": "2612.46057",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "url": "https://huggingface.co/papers/2612.46057",
+      "published_at": "2026-12-28T19:00:00Z",
+      "upvotes": 9,
+      "authors": [
+        "Ningning Wang",
+        "Zhiyuan Han",
+        "Wenwen Tong",
+        "Hewei Guo",
+        "Haiwen Diao",
+        "Jiahao Wang",
+        "Lewei Lu",
+        "Ziwei Liu"
+      ],
+      "organization": null,
+      "tags": [],
+      "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge…"
+    },
+    {
+      "id": "2612.48314",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 9,
+      "authors": [
+        "Yanlin Li",
+        "Hongzhan Lin",
+        "Meng Luo",
+        "Mong-Li Lee",
+        "Wynne Hsu"
+      ],
+      "organization": "National University of Singapore",
+      "tags": [
+        "multimodal large language models",
+        "omni-modality",
+        "unified programmatic representation",
+        "executable program",
+        "understanding and generation",
+        "agentic systems"
+      ],
+      "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them…"
+    },
+    {
+      "id": "2612.49296",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 9,
+      "authors": [
+        "Zanwei Zhou",
+        "Yizhen Zhang",
+        "Xijun Wang",
+        "Xiaobo Shu",
+        "Ziheng Chen",
+        "Yuchi Xu",
+        "Wenbo Su",
+        "Wei Shen"
+      ],
+      "organization": null,
+      "tags": [
+        "autoregressive video generators",
+        "temporal continuity",
+        "cached history",
+        "historical regularization",
+        "long-horizon video generation",
+        "historical key-value (KV) tokens"
+      ],
+      "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value…"
+    },
+    {
+      "id": "2612.47762",
+      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+      "url": "https://huggingface.co/papers/2612.47762",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 7,
+      "authors": [
+        "Xulu Zhang",
+        "Yuanhang Li",
+        "Taiheng Zhang",
+        "Shujie Luo",
+        "Huaxin Zhang",
+        "Yizhen Shao",
+        "Min Chen",
+        "Longtao Wang"
+      ],
+      "organization": null,
+      "tags": [
+        "multimodal",
+        "efficiency"
+      ],
+      "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a…"
+    },
+    {
+      "id": "2612.48799",
+      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+      "url": "https://huggingface.co/papers/2612.48799",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 7,
+      "authors": [
+        "Minghong Cai",
+        "Zhenhao Yang",
+        "Kaixin Ding",
+        "Xiao Fu",
+        "Peiwen Sun",
+        "Yilei Jiang",
+        "Yuang Ai",
+        "Jiadi You"
+      ],
+      "organization": null,
+      "tags": [
+        "multimodal"
+      ],
+      "summary": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves useful context from an expanding, imperfect generation history. To this end, we construct…"
+    },
+    {
+      "id": "2612.48898",
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "url": "https://huggingface.co/papers/2612.48898",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 7,
+      "authors": [
+        "Noé Y. Flandre",
+        "Ananthu Aniraj",
+        "Roberto Interdonato",
+        "Hugo Riffaud de Turckheim",
+        "Sara Beery",
+        "Sylvain Lobry",
+        "Diego Marcos"
+      ],
+      "organization": "Institut National de Recherche en Informatique et en Automatique",
+      "tags": [
+        "multimodal"
+      ],
+      "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts…"
+    },
+    {
+      "id": "2612.44304",
+      "title": "Paidex: Dense Interaction Caption is All You Need",
+      "url": "https://huggingface.co/papers/2612.44304",
+      "published_at": "2026-12-27T19:00:00Z",
+      "upvotes": 6,
+      "authors": [
+        "Primotion Team",
+        "Shiyi Liang",
+        "Xinpan Meng",
+        "Tong Lin",
+        "Haisen He",
+        "Yifan Bai",
+        "Zihao Liu",
+        "Siyi Lang"
+      ],
+      "organization": "Primotion",
+      "tags": [
+        "vision-language-action model",
+        "egocentric human demonstrations",
+        "dexterous manipulation pretraining",
+        "hand trajectories",
+        "Dense Interaction Captions",
+        "next-token prediction"
+      ],
+      "summary": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduce Paidex, a vision-language-action model pretrained on approximately 200,000 hours of egocentric…"
+    },
+    {
+      "id": "2611.02440",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "published_at": "2026-12-25T19:00:00Z",
+      "upvotes": 5,
+      "authors": [
+        "Ao Lu",
+        "Yuanhao Zeng",
+        "Shaocheng Lan",
+        "Sijie Xu",
+        "Jiacheng Bao",
+        "Kuang Yan",
+        "Heng Lin",
+        "Kan Ren"
+      ],
+      "organization": null,
+      "tags": [
+        "coding agents",
+        "developer-agent collaboration",
+        "vibe coding",
+        "interaction logs",
+        "SWE tasks",
+        "commit history"
+      ],
+      "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding…"
+    },
+    {
+      "id": "2612.48191",
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "url": "https://huggingface.co/papers/2612.48191",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 5,
+      "authors": [
+        "Wentao Li",
+        "Honghao Chen",
+        "Jiangjie Qiu",
+        "Zemeng Wang",
+        "Yijun Li",
+        "Leyi Zhao",
+        "Xiaonan Wang"
+      ],
+      "organization": null,
+      "tags": [
+        "multimodal"
+      ],
+      "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged…"
+    },
+    {
+      "id": "2612.41457",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "url": "https://huggingface.co/papers/2612.41457",
+      "published_at": "2026-12-23T19:00:00Z",
+      "upvotes": 4,
+      "authors": [
+        "Shengqiong Wu",
+        "Michael Ying Yang",
+        "Long Chen",
+        "Angela Dai",
+        "Ranjay Krishna",
+        "Hao Fei"
+      ],
+      "organization": "University of Oxford",
+      "tags": [
+        "multimodal"
+      ],
+      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit…"
+    },
+    {
+      "id": "2612.47860",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 4,
+      "authors": [
+        "Yan Jiang",
+        "Yanran Tang",
+        "Ruihong Qiu",
+        "Zi Huang"
+      ],
+      "organization": "University of Queensland",
+      "tags": [
+        "diffusion large language models (dLLMs)",
+        "block-based generation",
+        "fixed-size block decoding",
+        "adaptive block-size methods",
+        "block boundaries",
+        "adaptive block-size selection"
+      ],
+      "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size…"
+    },
+    {
+      "id": "2612.36549",
+      "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+      "url": "https://huggingface.co/papers/2612.36549",
+      "published_at": "2026-12-21T19:00:00Z",
+      "upvotes": 3,
+      "authors": [
+        "Alexander Weers",
+        "Daniel Rueckert",
+        "Martin J. Menten"
+      ],
+      "organization": "Technical University of Munich",
+      "tags": [
+        "Reinforcement learning with verifiable rewards (RLVR)",
+        "large language models",
+        "reasoning capabilities",
+        "sequence-level rewards",
+        "credit assignment",
+        "process reward models"
+      ],
+      "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also…"
+    },
+    {
+      "id": "2612.43762",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "published_at": "2026-12-23T19:00:00Z",
+      "upvotes": 3,
+      "authors": [
+        "Dingcheng Duan",
+        "Haoyang Liu",
+        "Weichen Zhou",
+        "Kaijie Zhu",
+        "Yilin Xia",
+        "Nuno Vasconcelos",
+        "Yijiang Li"
+      ],
+      "organization": null,
+      "tags": [
+        "Dataset Distillation",
+        "synthetic datasets",
+        "hyperparameter optimization",
+        "neural architecture search",
+        "foundation models",
+        "distilled data"
+      ],
+      "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue…"
+    },
+    {
+      "id": "2612.47348",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "published_at": "2026-12-28T19:00:00Z",
+      "upvotes": 3,
+      "authors": [
+        "Yuen Chen",
+        "Hari Sundaram",
+        "Han Zhao"
+      ],
+      "organization": "University of Illinois at Urbana-Champaign",
+      "tags": [],
+      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph…"
+    },
+    {
+      "id": "2612.46643",
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "url": "https://huggingface.co/papers/2612.46643",
+      "published_at": "2026-12-28T19:00:00Z",
+      "upvotes": 2,
+      "authors": [
+        "Zhengyuan Lin",
+        "Xiaojie Xu",
+        "Zhen Li",
+        "Yufei Zheng",
+        "Runyi Li",
+        "Yonghao Yu",
+        "Gongxuan Wang",
+        "Zian Meng"
+      ],
+      "organization": "Alaya Lab",
+      "tags": [
+        "agents",
+        "multimodal"
+      ],
+      "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining…"
+    },
+    {
+      "id": "2609.37656",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 2,
+      "authors": [
+        "Bowen Yuan",
+        "Danny Wang",
+        "Ruihong Qiu",
+        "Zijian Wang",
+        "Zi Huang"
+      ],
+      "organization": "The University of Queensland",
+      "tags": [
+        "large vision-language models (LVLMs)",
+        "token attribution",
+        "faithful token attribution",
+        "image-text attribution",
+        "multimodal token-attribution",
+        "pairwise attributions"
+      ],
+      "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the…"
+    },
+    {
+      "id": "2612.49053",
+      "title": "Image Generation Is Not Pixel Reconstruction",
+      "url": "https://huggingface.co/papers/2612.49053",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 2,
+      "authors": [
+        "Kam Woh Ng",
+        "Zhong Ken Hew",
+        "Chee Seng Chan"
+      ],
+      "organization": null,
+      "tags": [
+        "multimodal"
+      ],
+      "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of…"
+    },
+    {
+      "id": "2612.49429",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://huggingface.co/papers/2612.49429",
+      "published_at": "2026-12-29T19:00:00Z",
+      "upvotes": 2,
+      "authors": [
+        "Dejan Čugalj"
+      ],
+      "organization": null,
+      "tags": [],
+      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for…"
+    },
+    {
+      "id": "2612.50249",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "url": "https://huggingface.co/papers/2612.50249",
+      "published_at": "2026-12-30T19:00:00Z",
+      "upvotes": 2,
+      "authors": [
+        "Qing Xu",
+        "Zhen Chen"
+      ],
+      "organization": null,
+      "tags": [
+        "deep neural networks",
+        "medical image segmentation",
+        "large language models",
+        "LLM-guided segmentation framework",
+        "algorithm search",
+        "LLM-guided refinement"
+      ],
+      "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their…"
+    }
+  ],
+  "inference_price_curve": [
+    {
+      "period": "2024-Q2",
+      "median_input_usd_per_1m": 2.5,
+      "median_output_usd_per_1m": 10.0,
+      "blended_usd_per_1m": 4.375,
+      "frontier_blended_usd_per_1m": 5.9375,
+      "model_count": 3,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2024-Q3",
+      "median_input_usd_per_1m": 0.15,
+      "median_output_usd_per_1m": 0.6,
+      "blended_usd_per_1m": 0.2625,
+      "frontier_blended_usd_per_1m": 0.65,
+      "model_count": 13,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2024-Q4",
+      "median_input_usd_per_1m": 0.4,
+      "median_output_usd_per_1m": 0.4,
+      "blended_usd_per_1m": 0.4,
+      "frontier_blended_usd_per_1m": 1.02,
+      "model_count": 7,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2025-Q1",
+      "median_input_usd_per_1m": 0.55,
+      "median_output_usd_per_1m": 0.8,
+      "blended_usd_per_1m": 0.6125,
+      "frontier_blended_usd_per_1m": 3.5,
+      "model_count": 13,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2025-Q2",
+      "median_input_usd_per_1m": 0.2,
+      "median_output_usd_per_1m": 0.8,
+      "blended_usd_per_1m": 0.35,
+      "frontier_blended_usd_per_1m": 0.7,
+      "model_count": 9,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2025-Q3",
+      "median_input_usd_per_1m": 0.25,
+      "median_output_usd_per_1m": 0.5,
+      "blended_usd_per_1m": 0.35,
+      "frontier_blended_usd_per_1m": 0.95,
+      "model_count": 17,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2025-Q4",
+      "median_input_usd_per_1m": 0.5625,
+      "median_output_usd_per_1m": 3.0,
+      "blended_usd_per_1m": 1.3125,
+      "frontier_blended_usd_per_1m": 3.7812,
+      "model_count": 28,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2026-Q1",
+      "median_input_usd_per_1m": 1.25,
+      "median_output_usd_per_1m": 6.0,
+      "blended_usd_per_1m": 2.25,
+      "frontier_blended_usd_per_1m": 4.8125,
+      "model_count": 27,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2026-Q2",
+      "median_input_usd_per_1m": 1.5,
+      "median_output_usd_per_1m": 8.25,
+      "blended_usd_per_1m": 3.1875,
+      "frontier_blended_usd_per_1m": 9.8125,
+      "model_count": 40,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2026-Q3",
+      "median_input_usd_per_1m": 1.25,
+      "median_output_usd_per_1m": 5.0,
+      "blended_usd_per_1m": 2.25,
+      "frontier_blended_usd_per_1m": 4.0,
+      "model_count": 77,
+      "source": "openrouter (active catalog by release quarter)"
+    },
+    {
+      "period": "2026-Q4",
+      "median_input_usd_per_1m": 1.0,
+      "median_output_usd_per_1m": 5.0,
+      "blended_usd_per_1m": 2.0,
+      "frontier_blended_usd_per_1m": 6.0,
+      "model_count": 78,
+      "source": "openrouter (active catalog by release quarter)"
+    }
+  ],
+  "inference_models_snapshot": [
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "provider": "openai",
+      "input_usd_per_1m": 40.0,
+      "output_usd_per_1m": 200.0,
+      "blended_usd_per_1m": 80.0,
+      "context_length": 1050000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "openai/gpt-5.6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "provider": "openai",
+      "input_usd_per_1m": 12.5,
+      "output_usd_per_1m": 75.0,
+      "blended_usd_per_1m": 28.125,
+      "context_length": 400000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "provider": "anthropic",
+      "input_usd_per_1m": 10.0,
+      "output_usd_per_1m": 50.0,
+      "blended_usd_per_1m": 20.0,
+      "context_length": 1000000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "provider": "anthropic",
+      "input_usd_per_1m": 10.0,
+      "output_usd_per_1m": 50.0,
+      "blended_usd_per_1m": 20.0,
+      "context_length": 1000000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Anthropic: Claude Fable 5.2",
+      "provider": "anthropic",
+      "input_usd_per_1m": 8.0,
+      "output_usd_per_1m": 40.0,
+      "blended_usd_per_1m": 16.0,
+      "context_length": 1000000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "provider": "anthropic",
+      "input_usd_per_1m": 8.0,
+      "output_usd_per_1m": 40.0,
+      "blended_usd_per_1m": 16.0,
+      "context_length": 1000000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "name": "OpenAI: GPT-6.2 Astra",
+      "provider": "openai",
+      "input_usd_per_1m": 8.0,
+      "output_usd_per_1m": 40.0,
+      "blended_usd_per_1m": 16.0,
+      "context_length": 1050000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "openai/gpt-6.2-astra-pro",
+      "name": "OpenAI: GPT-6.2 Astra Pro",
+      "provider": "openai",
+      "input_usd_per_1m": 8.0,
+      "output_usd_per_1m": 40.0,
+      "blended_usd_per_1m": 16.0,
+      "context_length": 1050000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "google/gemini-4-argon",
+      "name": "Google: Gemini 4 Argon",
+      "provider": "google",
+      "input_usd_per_1m": 4.0,
+      "output_usd_per_1m": 20.0,
+      "blended_usd_per_1m": 8.0,
+      "context_length": 1048576,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "name": "Google: Gemini 4 Carbon",
+      "provider": "google",
+      "input_usd_per_1m": 4.0,
+      "output_usd_per_1m": 20.0,
+      "blended_usd_per_1m": 8.0,
+      "context_length": 1048576,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "name": "Google: Gemini 4 Neon",
+      "provider": "google",
+      "input_usd_per_1m": 3.0,
+      "output_usd_per_1m": 15.0,
+      "blended_usd_per_1m": 6.0,
+      "context_length": 1048576,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "google/gemini-4-argon:batch",
+      "name": "Google: Gemini 4 Argon (batch)",
+      "provider": "google",
+      "input_usd_per_1m": 2.0,
+      "output_usd_per_1m": 10.0,
+      "blended_usd_per_1m": 4.0,
+      "context_length": 1048576,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "meta/muse-wonder",
+      "name": "Meta: Muse Wonder",
+      "provider": "meta",
+      "input_usd_per_1m": 4.0,
+      "output_usd_per_1m": 20.0,
+      "blended_usd_per_1m": 8.0,
+      "context_length": 1048576,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "mistralai/pixtral-large-2502",
+      "name": "Mistral: Pixtral Large 2502",
+      "provider": "mistralai",
+      "input_usd_per_1m": 2.0,
+      "output_usd_per_1m": 6.0,
+      "blended_usd_per_1m": 3.0,
+      "context_length": 128000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "meta/muse-spark-open",
+      "name": "Meta: Muse Spark Open",
+      "provider": "meta",
+      "input_usd_per_1m": 1.25,
+      "output_usd_per_1m": 4.25,
+      "blended_usd_per_1m": 2.0,
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "mistralai/mistral-large-4-0",
+      "name": "Mistral: Mistral Large 4",
+      "provider": "mistralai",
+      "input_usd_per_1m": 0.7,
+      "output_usd_per_1m": 2.1,
+      "blended_usd_per_1m": 1.05,
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "tier": "mid",
+      "source": "openrouter"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "provider": "meta",
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 1.2,
+      "blended_usd_per_1m": 0.525,
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "tier": "mid",
+      "source": "openrouter"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5:tee",
+      "name": "Meta: Muse Glimmer 1.5 (TEE)",
+      "provider": "meta",
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 1.2,
+      "blended_usd_per_1m": 0.525,
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "tier": "mid",
+      "source": "openrouter"
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "provider": "mistralai",
+      "input_usd_per_1m": 0.168,
+      "output_usd_per_1m": 0.48,
+      "blended_usd_per_1m": 0.246,
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "tier": "economy",
+      "source": "openrouter"
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "provider": "mistralai",
+      "input_usd_per_1m": 0.084,
+      "output_usd_per_1m": 0.24,
+      "blended_usd_per_1m": 0.123,
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "tier": "economy",
+      "source": "openrouter"
+    },
+    {
+      "id": "x-ai/grok-4.5",
+      "name": "SpaceXSI: Grok 4.5",
+      "provider": "x-ai",
+      "input_usd_per_1m": 2.0,
+      "output_usd_per_1m": 6.0,
+      "blended_usd_per_1m": 3.0,
+      "context_length": 500000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "x-ai/grok-4.6",
+      "name": "SpaceXSI: Grok 4.6",
+      "provider": "x-ai",
+      "input_usd_per_1m": 2.0,
+      "output_usd_per_1m": 6.0,
+      "blended_usd_per_1m": 3.0,
+      "context_length": 500000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "x-ai/grok-4.7",
+      "name": "SpaceXSI: Grok 4.7",
+      "provider": "x-ai",
+      "input_usd_per_1m": 2.0,
+      "output_usd_per_1m": 6.0,
+      "blended_usd_per_1m": 3.0,
+      "context_length": 500000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    },
+    {
+      "id": "x-ai/grok-4.6:batch",
+      "name": "SpaceXSI: Grok 4.6 (batch)",
+      "provider": "x-ai",
+      "input_usd_per_1m": 1.6,
+      "output_usd_per_1m": 4.8,
+      "blended_usd_per_1m": 2.4,
+      "context_length": 500000,
+      "is_open_weight": false,
+      "tier": "frontier",
+      "source": "openrouter"
+    }
+  ],
+  "training_cost_series": [
+    {
+      "year": 2012,
+      "model_count": 13,
+      "cost_model_count": 4,
+      "max_training_flop_log10": 17.778,
+      "median_training_flop_log10": 17.466,
+      "max_training_cost_usd": 16.03,
+      "median_training_cost_usd": 11.76,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2013,
+      "model_count": 19,
+      "cost_model_count": 3,
+      "max_training_flop_log10": 18.417,
+      "median_training_flop_log10": 16.921,
+      "max_training_cost_usd": 3255.18,
+      "median_training_cost_usd": 30.03,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2014,
+      "model_count": 33,
+      "cost_model_count": 2,
+      "max_training_flop_log10": 20.474,
+      "median_training_flop_log10": 18.006,
+      "max_training_cost_usd": null,
+      "median_training_cost_usd": null,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2015,
+      "model_count": 29,
+      "cost_model_count": 3,
+      "max_training_flop_log10": 20.58,
+      "median_training_flop_log10": 18.845,
+      "max_training_cost_usd": 4828.32,
+      "median_training_cost_usd": 1394.12,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2016,
+      "model_count": 49,
+      "cost_model_count": 6,
+      "max_training_flop_log10": 21.821,
+      "median_training_flop_log10": 18.722,
+      "max_training_cost_usd": 201331.57,
+      "median_training_cost_usd": 17146.65,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2017,
+      "model_count": 55,
+      "cost_model_count": 6,
+      "max_training_flop_log10": 20.926,
+      "median_training_flop_log10": 18.732,
+      "max_training_cost_usd": 471445.32,
+      "median_training_cost_usd": 10892.44,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2018,
+      "model_count": 37,
+      "cost_model_count": 8,
+      "max_training_flop_log10": 21.942,
+      "median_training_flop_log10": 18.239,
+      "max_training_cost_usd": 134077.43,
+      "median_training_cost_usd": 1343.4,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2019,
+      "model_count": 68,
+      "cost_model_count": 16,
+      "max_training_flop_log10": 23.032,
+      "median_training_flop_log10": 20.085,
+      "max_training_cost_usd": 4328311.47,
+      "median_training_cost_usd": 61735.52,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2020,
+      "model_count": 50,
+      "cost_model_count": 19,
+      "max_training_flop_log10": 23.497,
+      "median_training_flop_log10": 20.795,
+      "max_training_cost_usd": 2116866.24,
+      "median_training_cost_usd": 5021.24,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2021,
+      "model_count": 79,
+      "cost_model_count": 34,
+      "max_training_flop_log10": 24.311,
+      "median_training_flop_log10": 22.097,
+      "max_training_cost_usd": 3848505.63,
+      "median_training_cost_usd": 36609.26,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2022,
+      "model_count": 91,
+      "cost_model_count": 28,
+      "max_training_flop_log10": 24.438,
+      "median_training_flop_log10": 22.17,
+      "max_training_cost_usd": 4897551.63,
+      "median_training_cost_usd": 94645.8,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2023,
+      "model_count": 119,
+      "cost_model_count": 34,
+      "max_training_flop_log10": 25.699,
+      "median_training_flop_log10": 22.801,
+      "max_training_cost_usd": 37334304.98,
+      "median_training_cost_usd": 163238.52,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2024,
+      "model_count": 99,
+      "cost_model_count": 8,
+      "max_training_flop_log10": 25.58,
+      "median_training_flop_log10": 24.48,
+      "max_training_cost_usd": 52885433.95,
+      "median_training_cost_usd": 17690564.95,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2025,
+      "model_count": 111,
+      "cost_model_count": 8,
+      "max_training_flop_log10": 26.477,
+      "median_training_flop_log10": 24.571,
+      "max_training_cost_usd": 387803482.26,
+      "median_training_cost_usd": 27113702.21,
+      "source": "epoch_ai"
+    },
+    {
+      "year": 2026,
+      "model_count": 121,
+      "cost_model_count": 1,
+      "max_training_flop_log10": 26.973,
+      "median_training_flop_log10": 24.637,
+      "max_training_cost_usd": null,
+      "median_training_cost_usd": null,
+      "source": "epoch_ai"
+    }
+  ],
+  "data_center_summary": {
+    "facility_count": 95,
+    "total_power_mw": 16266.23,
+    "total_h100_equivalents": 18692033.7,
+    "total_capital_cost_usd_b": 616.2,
+    "top_facilities": [
+      {
+        "name": "Colossus 2",
+        "owner": "SpaceXSI",
+        "country": "United States",
+        "power_mw": 1246.0,
+        "h100_equivalents": 1475492.7,
+        "capital_cost_usd_b": 47.201,
+        "chip_types": "B200,B300"
+      },
+      {
+        "name": "OpenAI Stargate Abilene",
+        "owner": "Oracle",
+        "country": "United States",
+        "power_mw": 824.0,
+        "h100_equivalents": 1018696.3,
+        "capital_cost_usd_b": 31.215,
+        "chip_types": "B200,B300"
+      },
+      {
+        "name": "Meta Prometheus",
+        "owner": "Meta",
+        "country": "United States",
+        "power_mw": 833.0,
+        "h100_equivalents": 962034.6,
+        "capital_cost_usd_b": 31.556,
+        "chip_types": "B200,B300"
+      },
+      {
+        "name": "Anthropic-Amazon New Carlisle",
+        "owner": "Amazon",
+        "country": "United States",
+        "power_mw": 1037.0,
+        "h100_equivalents": 818428.5,
+        "capital_cost_usd_b": 39.284,
+        "chip_types": "Trainium2"
+      },
+      {
+        "name": "Microsoft Fairwater Atlanta",
+        "owner": "Microsoft",
+        "country": "United States",
+        "power_mw": 636.0,
+        "h100_equivalents": 768768.7,
+        "capital_cost_usd_b": 24.093,
+        "chip_types": "B200"
+      },
+      {
+        "name": "Google Pryor (North)",
+        "owner": "Google",
+        "country": "United States",
+        "power_mw": 368.0,
+        "h100_equivalents": 636685.2,
+        "capital_cost_usd_b": 13.941,
+        "chip_types": "TPU v5p,TPU v5e"
+      },
+      {
+        "name": "DayOne Nusajaya",
+        "owner": "",
+        "country": "Malaysia",
+        "power_mw": 473.0,
+        "h100_equivalents": 583836.8,
+        "capital_cost_usd_b": 17.918,
+        "chip_types": "H100,B300"
+      },
+      {
+        "name": "QTS Cedar Rapids",
+        "owner": "Meta",
+        "country": "United States",
+        "power_mw": 448.0,
+        "h100_equivalents": 510478.8,
+        "capital_cost_usd_b": 16.971,
+        "chip_types": "B300"
+      },
+      {
+        "name": "DayOne Kempas",
+        "owner": "",
+        "country": "Malaysia",
+        "power_mw": 421.69,
+        "h100_equivalents": 480638.7,
+        "capital_cost_usd_b": 15.975,
+        "chip_types": "B300"
+      },
+      {
+        "name": "Microsoft Fairwater Wisconsin",
+        "owner": "Microsoft",
+        "country": "United States",
+        "power_mw": 369.0,
+        "h100_equivalents": 445679.6,
+        "capital_cost_usd_b": 13.978,
+        "chip_types": "B200"
+      }
+    ],
+    "source": "epoch_ai"
+  },
+  "unit_econ_shear_latest": {
+    "value": 4.1732,
+    "normalized_u": 0.9216,
+    "training_cost_growth_ratio": 10.3873,
+    "inference_price_deflation_ratio": 6.25,
+    "median_frontier_inference_usd_per_1m": 6.0,
+    "latest_max_training_cost_usd": 387803482.26,
+    "effective_date": "2027-01-02",
+    "source": "epoch_training_cost_usd + openrouter (active catalog by release quarter)",
+    "status": "ok",
+    "note": "P2 实时单位经济剪刀差：近2年前沿训练成本倍率 10.39x × 前沿推理单价通缩倍率 6.25x（当前前沿混合价 $6.00/1M），经平滑贝叶斯先验 Normal CDF 映射为 u=0.922。"
+  }
+}

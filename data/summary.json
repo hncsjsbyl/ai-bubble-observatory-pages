@@ -1,0 +1,281 @@
+{
+  "as_of_date": "2026-12-31",
+  "generated_at_utc": "2027-01-01T03:49:46.275173+00:00",
+  "model_version": "ABT-v1.3",
+  "briefing_mode": "deterministic",
+  "llm_fallback_reason": null,
+  "temperature_c": 78.68,
+  "delta_7d": -1.06,
+  "zone": "HOT",
+  "zone_label_zh": "高热脆弱区",
+  "trigger_score": 59.19,
+  "joint_risk_score": 65.44,
+  "regime": "FRAGILE_MELT_UP",
+  "regime_label_zh": "高热脆弱（融涨警戒）",
+  "crash_prob_12m": 0.0926,
+  "crash_at_risk_5pct": -0.4572,
+  "track_attribution": {
+    "temperature_and_regime": "track_b_ai_structural",
+    "crash_prob_and_car": "track_a_long_horizon"
+  },
+  "track_a_calibrated": {
+    "as_of_date": "2026-12-30",
+    "temperature_c": 47.81,
+    "delta_7d": -3.19,
+    "trigger_score": 61.29,
+    "joint_risk_score": 48.83,
+    "regime": "CALM",
+    "regime_label_zh": "平稳观察",
+    "crash_prob_12m": 0.0926,
+    "crash_at_risk_5pct": -0.4572,
+    "prob_status": "calibrated",
+    "role_note_zh": "Track A 基于 1995–2026 年跨越互联网泡沫、2008 金融危机与 2021 零利率周期的 Purged Walk-Forward 均衡似然比单调逻辑回归（固定结构先验 0.10）与 5% Crash-at-Risk 校准输出，为统计校准基准轨。"
+  },
+  "track_b_ai_structural": {
+    "as_of_date": "2026-12-31",
+    "temperature_c": 78.68,
+    "delta_7d": -1.06,
+    "trigger_score": 59.19,
+    "joint_risk_score": 65.44,
+    "regime": "FRAGILE_MELT_UP",
+    "regime_label_zh": "高热脆弱（融涨警戒）",
+    "informational_wf_prob_12m": 0.1167,
+    "informational_car_5pct": -0.303,
+    "prob_status": "informational_only",
+    "role_note_zh": "免责声明：Track B 覆盖 2013–2026 年 AI CapEx 与企业债务周期，样本尚处于右删失未完全出清阶段，其 Walk-Forward 12M 概率与 5% CaR 仅作结构参考（informational_only），不作为短周期择时触发或已校准崩盘概率；统计校准 12M 崩盘概率请严格以 Track A（1995–2026）为准。"
+  },
+  "top_driver_pillars": [
+    {
+      "id": "P2_capex_roi_gap",
+      "name_zh": "AI 产业 CapEx-ROI 剪刀差",
+      "score_0_100": 99.98,
+      "weight": 0.25
+    },
+    {
+      "id": "P4_corporate_debt_shift",
+      "name_zh": "企业债务转向与表外结构脆弱性",
+      "score_0_100": 95.83,
+      "weight": 0.13
+    }
+  ],
+  "trigger_status_summary_zh": "快轨催化指数 R=59.2（低于点火阈值 65.0，尚未触发宏观紧缩点火红灯）；五项催化因子中最高压力源为「供应链减速与相对动量转弱」（68.9/100）；近 14 日海外官方负向叙事冲击 r5=0.00（0.0/100）（负向事件 0 条）。",
+  "headline_summary": "截至2026-12-31，海外AI泡沫结构轨(Track B)温度78.7°C（高热脆弱区，7日-1.1°C），快轨催化R=59.2、处高热脆弱（融涨警戒），主驱动为AI CapEx-ROI 剪刀差、企业债务与表外脆弱性。长周期校准轨(Track A)12个月崩盘概率9.3%、5%尾部风险(CaR)-45.7%。前沿算力剪刀差高位承压，大厂动态录得5条S级重磅发布；四层产业链性价比前排居于MU、AVGO、ASML等标的，建议结合区制与宏观折价严控敞口。",
+  "briefing_sections": {
+    "thermometer_zh": "海外 AI 专项 5 支柱结构监测轨（Track B，截至 2026-12-31）最新泡沫温度为 78.7°C（高热脆弱区，7 日变动 -1.1°C，高温阈值 τ_T=70.0°C），其中线性分 T_lin=76.1、凸性分 T_pow=80.3、CISS 传染指数 T_ciss=45.3，实际传染加成 +0.9°C；核心驱动支柱为：AI 产业 CapEx-ROI 剪刀差（100.0分，权重25%）；企业债务转向与表外结构脆弱性（95.8分，权重13%）。长周期统计校准基线（Track A，1995–2026 NASDAQ-100，当前温度 47.8°C）对应未来 12 个月校准崩盘概率为 9.3%，5% 尾部风险（CaR）为 -45.7%（Track B 自身样本外参考概率为 11.7%，因右删失仅作 informational_only 展示）。",
+    "catalyst_zh": "当前四态区制处于「高热脆弱（融涨警戒）」（联合风险分 J=65.4）。快轨催化指数 R=59.2（低于点火阈值 65.0，尚未触发宏观紧缩点火红灯）；五项催化因子中最高压力源为「供应链减速与相对动量转弱」（68.9/100）；近 14 日海外官方负向叙事冲击 r5=0.00（0.0/100）（负向事件 0 条）。海外大厂官方动态前排聚焦：[S级｜模型发布] Google AI Blog（中性动态）：60 of our biggest announcements in 2026；[S级｜模型发布] Google AI Blog（中性动态）：The latest AI news we announced in December 2026；[S级｜模型发布] Google DeepMind Blog（中性动态）：Dedicated cryptanalysis safeguards for Gemini。",
+    "frontier_zh": "单位经济剪刀差标准化读数 u=0.92（原始值 4.17），处于高位承压区，表明前沿模型训练投入增速显著快于推理 Token 单价通缩后的商业化回本节奏。前沿模型混合推理单价最新中位数为 $6.00/1M Tokens（覆盖 78 个模型），较2023 年 GPT-4 上市基准（$37.50/1M）累计降价 84.0%（通缩 6.25x）。Epoch AI 统计显示近两年（2024–2025）单模型最高训练成本达 $387.8M（峰现于 2025 年），较前两年峰值扩张约 10.39x。Hugging Face 今日收录 25 篇前沿论文，高赞代表作包括《WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations》。",
+    "equities_zh": "四层海外 AI 产业链（覆盖 22 只核心标的）评估显示：因 Track B 温度（78.7°C）已高于 70.0°C，四层标的已按 γ(L1–L4) 启动宏观过热折价扣分。综合性价比前排标的为 MU（上游算力与半导体，V=70.5，源:yfinance）、AVGO（上游算力与半导体，V=56.2，源:sec_edgar_pit）、ASML（上游算力与半导体，V=56.0，源:yfinance）、NVDA（上游算力与半导体，V=55.7，源:sec_edgar_pit）；需审慎观察或回避追高标的包括 ORCL（V=22.6）、CEG（V=37.2）、SNOW（V=37.8）、AMD（V=40.3）。数据健康度：fresh（EDGAR 13 家 / yfinance 9 家 / 降级 0 家）。"
+  },
+  "top_events": [
+    {
+      "id": "0a64d9598dfb",
+      "source": "Google AI Blog",
+      "category": "frontier_lab",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "published_at": "2026-12-29T15:00:00Z",
+      "grade": "S",
+      "chain_tiers": [
+        "L3_cloud_hyperscalers"
+      ],
+      "summary_zh": "[S级｜模型发布] Google AI Blog（中性动态）：60 of our biggest announcements in 2026。"
+    },
+    {
+      "id": "5b47fd950137",
+      "source": "Google AI Blog",
+      "category": "frontier_lab",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "published_at": "2026-12-29T15:00:00Z",
+      "grade": "S",
+      "chain_tiers": [
+        "L3_cloud_hyperscalers"
+      ],
+      "summary_zh": "[S级｜模型发布] Google AI Blog（中性动态）：The latest AI news we announced in December 2026。"
+    },
+    {
+      "id": "0f1ee0be9447",
+      "source": "Google DeepMind Blog",
+      "category": "frontier_lab",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "published_at": "2026-12-27T14:50:31Z",
+      "grade": "S",
+      "chain_tiers": [
+        "L3_cloud_hyperscalers"
+      ],
+      "summary_zh": "[S级｜模型发布] Google DeepMind Blog（中性动态）：Dedicated cryptanalysis safeguards for Gemini。"
+    },
+    {
+      "id": "aeb6ccc70b9b",
+      "source": "OpenAI News",
+      "category": "frontier_lab",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00Z",
+      "grade": "S",
+      "chain_tiers": [
+        "L3_cloud_hyperscalers"
+      ],
+      "summary_zh": "[S级｜模型发布] OpenAI News（中性动态）：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra。"
+    },
+    {
+      "id": "1c9692f31592",
+      "source": "OpenAI News",
+      "category": "frontier_lab",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published_at": "2026-12-21T00:00:00Z",
+      "grade": "S",
+      "chain_tiers": [
+        "L3_cloud_hyperscalers"
+      ],
+      "summary_zh": "[S级｜模型发布] OpenAI News（中性动态）：Hebbia gets the right answer in 40% fewer steps with GPT-6.3。"
+    }
+  ],
+  "frontier_highlights": {
+    "unit_econ_shear_value": 4.1732,
+    "unit_econ_shear_u": 0.9216,
+    "unit_econ_shear_status": "ok",
+    "unit_econ_shear_level_tag": "高位承压",
+    "unit_econ_shear_summary_zh": "单位经济剪刀差标准化读数 u=0.92（原始值 4.17），处于高位承压区，表明前沿模型训练投入增速显著快于推理 Token 单价通缩后的商业化回本节奏。",
+    "daily_papers_count": 25,
+    "top_papers": [
+      {
+        "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+        "upvotes": 108,
+        "url": "https://huggingface.co/papers/2612.47164"
+      },
+      {
+        "title": "Learning the dynamics of clinical trajectories during hospitalization",
+        "upvotes": 67,
+        "url": "https://huggingface.co/papers/2612.47620"
+      },
+      {
+        "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+        "upvotes": 50,
+        "url": "https://huggingface.co/papers/2612.48821"
+      }
+    ],
+    "median_frontier_inference_usd_per_1m": 6.0,
+    "inference_price_deflation_ratio": 6.25,
+    "inference_price_trend_zh": "前沿模型混合推理单价最新中位数为 $6.00/1M Tokens（覆盖 78 个模型），较2023 年 GPT-4 上市基准（$37.50/1M）累计降价 84.0%（通缩 6.25x）。",
+    "latest_max_training_cost_usd": 387803482.26,
+    "training_cost_growth_ratio": 10.3873,
+    "training_cost_trend_zh": "Epoch AI 统计显示近两年（2024–2025）单模型最高训练成本达 $387.8M（峰现于 2025 年），较前两年峰值扩张约 10.39x。"
+  },
+  "equities_watchlist": {
+    "top_opportunities": [
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "tier": "L1_compute_semi",
+        "tier_label_zh": "上游算力与半导体",
+        "score_v": 70.52,
+        "macro_discount_applied": 3.91,
+        "ev_sales": 3.81,
+        "p_fcf": 16.25,
+        "fundamental_source": "yfinance"
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "tier": "L1_compute_semi",
+        "tier_label_zh": "上游算力与半导体",
+        "score_v": 56.22,
+        "macro_discount_applied": 3.91,
+        "ev_sales": 17.65,
+        "p_fcf": 40.87,
+        "fundamental_source": "sec_edgar_pit"
+      },
+      {
+        "ticker": "ASML",
+        "name": "ASML Holding N.V.",
+        "tier": "L1_compute_semi",
+        "tier_label_zh": "上游算力与半导体",
+        "score_v": 55.99,
+        "macro_discount_applied": 3.91,
+        "ev_sales": 12.26,
+        "p_fcf": 47.68,
+        "fundamental_source": "yfinance"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "tier": "L1_compute_semi",
+        "tier_label_zh": "上游算力与半导体",
+        "score_v": 55.71,
+        "macro_discount_applied": 3.91,
+        "ev_sales": 8.9,
+        "p_fcf": 21.76,
+        "fundamental_source": "sec_edgar_pit"
+      }
+    ],
+    "caution_list": [
+      {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "tier": "L3_cloud_hyperscalers",
+        "tier_label_zh": "云底座与大模型巨头",
+        "score_v": 22.61,
+        "macro_discount_applied": 2.6,
+        "ev_sales": 6.45,
+        "p_fcf": null,
+        "fundamental_source": "sec_edgar_pit",
+        "caution_reason_zh": "受高温区宏观折价拖累（-2.6分），综合性价比靠后"
+      },
+      {
+        "ticker": "CEG",
+        "name": "Constellation Energy Corporation",
+        "tier": "L2_dc_power_infra",
+        "tier_label_zh": "数据中心基建与电力液冷",
+        "score_v": 37.17,
+        "macro_discount_applied": 3.04,
+        "ev_sales": 3.41,
+        "p_fcf": null,
+        "fundamental_source": "yfinance",
+        "caution_reason_zh": "受高温区宏观折价拖累（-3.0分），综合性价比靠后"
+      },
+      {
+        "ticker": "SNOW",
+        "name": "Snowflake Inc.",
+        "tier": "L4_ai_applications",
+        "tier_label_zh": "下游AI应用与软件",
+        "score_v": 37.78,
+        "macro_discount_applied": 3.47,
+        "ev_sales": 18.93,
+        "p_fcf": 89.32,
+        "fundamental_source": "sec_edgar_pit",
+        "caution_reason_zh": "受高温区宏观折价拖累（-3.5分），综合性价比靠后"
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "tier": "L1_compute_semi",
+        "tier_label_zh": "上游算力与半导体",
+        "score_v": 40.3,
+        "macro_discount_applied": 3.91,
+        "ev_sales": 16.84,
+        "p_fcf": 109.39,
+        "fundamental_source": "sec_edgar_pit",
+        "caution_reason_zh": "受高温区宏观折价拖累（-3.9分），综合性价比靠后"
+      }
+    ]
+  },
+  "data_freshness": {
+    "overall_status": "fresh",
+    "latest_market_date": "2026-12-31",
+    "thermometer_ok_count": 25,
+    "thermometer_total_count": 25,
+    "feeds_ok_count": 14,
+    "feeds_total_count": 14,
+    "frontier_ok_count": 5,
+    "frontier_total_count": 5,
+    "equities_sources_ok_count": 3,
+    "equities_sources_total_count": 3,
+    "equities_edgar_count": 13,
+    "equities_yfinance_count": 9,
+    "equities_degraded_count": 0,
+    "stale_or_failed_sources": []
+  }
+}
